@@ -1,0 +1,6 @@
+sentence-transformers
+chromadb
+openai
+python-dotenv
+langchain
+langchain-text-splitters
